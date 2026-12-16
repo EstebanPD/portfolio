@@ -161,6 +161,8 @@ const es: Dictionary = {
           "JWT",
           "PHP",
           "Laravel",
+          "Java",
+          "Spring Boot",
         ],
       },
       {
@@ -181,6 +183,7 @@ const es: Dictionary = {
           "API Gateway",
           "CloudWatch",
           "Docker",
+          "Kubernetes",
           "GitHub Actions",
           "Jenkins",
           "Vercel",
@@ -243,7 +246,7 @@ const es: Dictionary = {
     title: "Educación y certificaciones",
     items: [
       {
-        degree: "Estudios universitarios — séptimo semestre",
+        degree: "Ingeniería de Software — séptimo semestre",
         school: "Politécnico Grancolombiano",
         period: "En curso",
       },
@@ -522,6 +525,8 @@ const en: Dictionary = {
           "JWT",
           "PHP",
           "Laravel",
+          "Java",
+          "Spring Boot",
         ],
       },
       {
@@ -542,6 +547,7 @@ const en: Dictionary = {
           "API Gateway",
           "CloudWatch",
           "Docker",
+          "Kubernetes",
           "GitHub Actions",
           "Jenkins",
           "Vercel",
@@ -604,7 +610,7 @@ const en: Dictionary = {
     title: "Education & Certifications",
     items: [
       {
-        degree: "University studies — seventh semester",
+        degree: "Software Engineering — seventh semester",
         school: "Politécnico Grancolombiano",
         period: "In progress",
       },
