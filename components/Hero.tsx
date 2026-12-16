@@ -117,8 +117,9 @@ export default function Hero() {
               {`const dev = {
   name: "Esteban Pinilla",
   stack: ["React", "Next.js",
-    "Node.js", "TypeScript"],
-  years: 7,
+    "Node.js", "NestJS",
+    "TypeScript"],
+  years: 8,
 };`}
             </pre>
             <div className="flex items-center justify-between text-xs text-white/40">

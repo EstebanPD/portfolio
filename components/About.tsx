@@ -48,11 +48,26 @@ export default function About() {
               </div>
               <h3 className="font-display text-lg font-semibold text-white">{education.title}</h3>
             </div>
-            <div>
-              <p className="font-medium text-white">{education.degree}</p>
-              <p className="mt-1 text-sm text-white/60">{education.school}</p>
-              <p className="mt-1 text-sm text-white/40">{education.period}</p>
-            </div>
+            <ul className="space-y-4">
+              {education.items.map((item) => (
+                <li key={item.degree} className="border-t border-white/10 pt-4 first:border-t-0 first:pt-0">
+                  <p className="font-medium text-white">{item.degree}</p>
+                  <p className="mt-1 text-sm text-white/60">{item.school}</p>
+                  <p className="mt-1 text-sm text-white/40">{item.period}</p>
+                  {item.url && (
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${education.viewCertificate}: ${item.degree}`}
+                      className="focus-ring mt-1 inline-block rounded-md text-sm font-medium text-cyan-300 transition-colors hover:text-white"
+                    >
+                      {education.viewCertificate} →
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ul>
           </motion.div>
         </div>
       </div>
