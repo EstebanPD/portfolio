@@ -12,6 +12,13 @@ export interface ExperienceEntry {
   roles: ExperienceRole[];
 }
 
+export interface EducationItem {
+  degree: string;
+  school: string;
+  period: string;
+  url?: string;
+}
+
 export interface SkillGroup {
   label: string;
   items: string[];
@@ -67,9 +74,8 @@ export interface Dictionary {
   };
   education: {
     title: string;
-    degree: string;
-    school: string;
-    period: string;
+    items: EducationItem[];
+    viewCertificate: string;
   };
   projects: {
     title: string;

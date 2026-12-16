@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { LanguageProvider } from "@/context/LanguageContext";
-import { siteConfig } from "@/lib/content";
+import { content, siteConfig } from "@/lib/content";
 
 // Self-hosted fonts via @fontsource: the actual font files ship inside
 // node_modules and are bundled at build time, so there is zero runtime
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Esteban Pinilla Delgado",
   },
   description:
-    "Desarrollador Full Stack con +7 años de experiencia en React, Next.js, Node.js y TypeScript. Arquitecturas frontend escalables, SEO técnico y liderazgo de equipos.",
+    content.es.meta.description,
   keywords: [
     "Esteban Pinilla",
     "Desarrollador Full Stack",
@@ -55,13 +55,13 @@ export const metadata: Metadata = {
     siteName: `${siteConfig.name} — Portfolio`,
     title: "Esteban Pinilla Delgado | Full Stack Developer — React & Next.js",
     description:
-      "Desarrollador Full Stack con +7 años de experiencia en React, Next.js, Node.js y TypeScript.",
+      "Más de 8 años creando productos web con React, Next.js, Node.js y TypeScript. Backend, frontend, SEO técnico e IA aplicada.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Esteban Pinilla Delgado | Full Stack Developer",
     description:
-      "Desarrollador Full Stack con +7 años de experiencia en React, Next.js, Node.js y TypeScript.",
+      "Más de 8 años creando productos web con React, Next.js, Node.js y TypeScript. Backend, frontend, SEO técnico e IA aplicada.",
   },
   robots: {
     index: true,
@@ -101,15 +101,13 @@ const jsonLd = {
     "React",
     "Next.js",
     "Node.js",
+    "NestJS",
     "TypeScript",
+    "PostgreSQL",
     "GraphQL",
     "SEO técnico",
     "Web Performance",
   ],
-  worksFor: {
-    "@type": "Organization",
-    name: "Magneto",
-  },
   address: {
     "@type": "PostalAddress",
     addressCountry: "CO",

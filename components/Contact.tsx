@@ -40,7 +40,7 @@ export default function Contact() {
     },
     {
       label: contact.linkedinLabel,
-      value: "linkedin.com/in/estebanpinilla",
+      value: "linkedin.com/in/esteban-pinilla-delgado",
       href: siteConfig.linkedinUrl,
       icon: (
         <path
@@ -75,7 +75,7 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-60px" }}
           transition={{ duration: 0.5 }}
-          className="mx-auto grid max-w-3xl gap-4 sm:grid-cols-2"
+          className="mx-auto grid max-w-3xl grid-cols-1 gap-4 sm:grid-cols-2"
         >
           {items.map((item) => (
             <a
@@ -83,7 +83,7 @@ export default function Contact() {
               href={item.href}
               target={item.href.startsWith("http") ? "_blank" : undefined}
               rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="focus-ring card-surface group flex items-center gap-4 rounded-xl p-4 transition-colors hover:border-violet-400/50"
+              className="focus-ring card-surface group flex min-w-0 items-center gap-4 rounded-xl p-4 transition-colors hover:border-violet-400/50"
             >
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-violet-500/20 to-cyan-500/20 text-white">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">

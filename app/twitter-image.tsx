@@ -74,7 +74,7 @@ export default function Image() {
           Delgado
         </div>
         <div style={{ display: "flex", fontSize: 32, color: "#c9c9dd", marginTop: 28 }}>
-          React · Next.js · Node.js · TypeScript
+          React · Next.js · Node.js · NestJS · TypeScript
         </div>
       </div>
     ),
