@@ -203,7 +203,7 @@ const es: Dictionary = {
         slug: "productos-upc",
         title: "Catálogo de Productos UPC",
         description:
-          "Aplicación full stack para administrar productos por código de barras: API en NestJS con roles y sesiones revocables, carga de CSV validada fila por fila y front en Next.js con búsqueda y filtros. Demo con acceso de consulta: manager@demo.local / Manager123!",
+          "Aplicación full stack para administrar productos por código de barras: API en NestJS con roles y sesiones revocables, carga de CSV validada fila por fila y front en Next.js con búsqueda y filtros. Demo con acceso: administrador admin@demo.local / Admin123! · consulta manager@demo.local / Manager123!. Los datos se restauran cada noche.",
         tags: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Docker", "Jest"],
         repoUrl: "https://github.com/EstebanPD/Productos-UPC",
         demoUrl: "https://productos.estebanpinilladev.com",
@@ -479,7 +479,7 @@ const en: Dictionary = {
         slug: "productos-upc",
         title: "UPC Product Catalog",
         description:
-          "Full stack app for managing products by barcode: a NestJS API with roles and revocable sessions, CSV import validated row by row, and a Next.js front end with search and filters. Read-only demo login: manager@demo.local / Manager123!",
+          "Full stack app for managing products by barcode: a NestJS API with roles and revocable sessions, CSV import validated row by row, and a Next.js front end with search and filters. Demo logins: admin admin@demo.local / Admin123! · read-only manager@demo.local / Manager123!. Data resets every night.",
         tags: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Docker", "Jest"],
         repoUrl: "https://github.com/EstebanPD/Productos-UPC",
         demoUrl: "https://productos.estebanpinilladev.com",
