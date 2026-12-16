@@ -199,6 +199,17 @@ const es: Dictionary = {
         placeholder: false,
         accent: "violet",
       },
+      {
+        slug: "productos-upc",
+        title: "Catálogo de Productos UPC",
+        description:
+          "Aplicación full stack para administrar productos por código de barras: API en NestJS con roles y sesiones revocables, carga de CSV validada fila por fila y front en Next.js con búsqueda y filtros. Demo con acceso de consulta: manager@demo.local / Manager123!",
+        tags: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Docker", "Jest"],
+        repoUrl: "https://github.com/EstebanPD/Productos-UPC",
+        demoUrl: "https://productos.estebanpinilladev.com",
+        placeholder: false,
+        accent: "cyan",
+      },
       // {
       //   slug: "b2b-platform",
       //   title: "Plataforma B2B — Automatización de flujos",
@@ -463,6 +474,17 @@ const en: Dictionary = {
         demoUrl: "https://restaurantes.estebanpinilladev.com/dashboard",
         placeholder: false,
         accent: "violet",
+      },
+      {
+        slug: "productos-upc",
+        title: "UPC Product Catalog",
+        description:
+          "Full stack app for managing products by barcode: a NestJS API with roles and revocable sessions, CSV import validated row by row, and a Next.js front end with search and filters. Read-only demo login: manager@demo.local / Manager123!",
+        tags: ["NestJS", "Next.js", "TypeScript", "PostgreSQL", "Docker", "Jest"],
+        repoUrl: "https://github.com/EstebanPD/Productos-UPC",
+        demoUrl: "https://productos.estebanpinilladev.com",
+        placeholder: false,
+        accent: "cyan",
       },
       // {
       //   slug: "b2b-platform",
